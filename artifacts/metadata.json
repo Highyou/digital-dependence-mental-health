@@ -1,0 +1,208 @@
+{
+  "numeric": {
+    "age": {
+      "min": 13.0,
+      "max": 50.0,
+      "mean": 28.07857142857143,
+      "is_int": true
+    },
+    "device_hours_per_day": {
+      "min": 0.28,
+      "max": 17.16,
+      "mean": 7.317677142857143,
+      "is_int": false
+    },
+    "phone_unlocks": {
+      "min": 9.0,
+      "max": 374.0,
+      "mean": 147.10742857142858,
+      "is_int": true
+    },
+    "notifications_per_day": {
+      "min": 22.0,
+      "max": 1211.0,
+      "mean": 335.1171428571429,
+      "is_int": true
+    },
+    "social_media_mins": {
+      "min": 0.0,
+      "max": 631.0,
+      "mean": 159.36285714285714,
+      "is_int": true
+    },
+    "study_mins": {
+      "min": 0.0,
+      "max": 418.0,
+      "mean": 108.11657142857143,
+      "is_int": true
+    },
+    "physical_activity_days": {
+      "min": 0.0,
+      "max": 7.0,
+      "mean": 3.35,
+      "is_int": false
+    },
+    "sleep_hours": {
+      "min": 3.0,
+      "max": 11.00456608768657,
+      "mean": 7.254481132826009,
+      "is_int": false
+    },
+    "sleep_quality": {
+      "min": 1.0,
+      "max": 5.0,
+      "mean": 2.7088475697910046,
+      "is_int": false
+    },
+    "anxiety_score": {
+      "min": 0.0,
+      "max": 27.154216664249446,
+      "mean": 7.183858027785496,
+      "is_int": false
+    },
+    "depression_score": {
+      "min": 0.0,
+      "max": 27.0,
+      "mean": 8.83,
+      "is_int": false
+    },
+    "stress_level": {
+      "min": 1.0,
+      "max": 10.0,
+      "mean": 5.076560326223328,
+      "is_int": false
+    },
+    "happiness_score": {
+      "min": 0.0,
+      "max": 10.0,
+      "mean": 6.418568102444703,
+      "is_int": false
+    },
+    "focus_score": {
+      "min": 0.0,
+      "max": 100.0,
+      "mean": 41.59859976662777,
+      "is_int": false
+    },
+    "productivity_score": {
+      "min": 33.0,
+      "max": 95.0,
+      "mean": 65.29930112427834,
+      "is_int": false
+    },
+    "digital_dependence_score": {
+      "min": 5.6,
+      "max": 89.2,
+      "mean": 36.68415185296776,
+      "is_int": false
+    }
+  },
+  "categorical": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "region": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "Middle East",
+      "North America",
+      "South America"
+    ],
+    "income_level": [
+      "High",
+      "Low",
+      "Lower-Mid",
+      "Upper-Mid"
+    ],
+    "education_level": [
+      "Bachelor",
+      "High School",
+      "Master",
+      "PhD"
+    ],
+    "daily_role": [
+      "Caregiver/Home",
+      "Full-time Employee",
+      "Part-time/Shift",
+      "Student",
+      "Unemployed_Looking"
+    ],
+    "device_type": [
+      "Android",
+      "Laptop",
+      "Tablet",
+      "iPhone"
+    ]
+  },
+  "num_cols": [
+    "age",
+    "device_hours_per_day",
+    "phone_unlocks",
+    "notifications_per_day",
+    "social_media_mins",
+    "study_mins",
+    "physical_activity_days",
+    "sleep_hours",
+    "sleep_quality",
+    "anxiety_score",
+    "depression_score",
+    "stress_level",
+    "happiness_score",
+    "focus_score",
+    "productivity_score",
+    "digital_dependence_score"
+  ],
+  "cat_cols": [
+    "gender",
+    "region",
+    "income_level",
+    "education_level",
+    "daily_role",
+    "device_type"
+  ],
+  "feat_names_encoded": [
+    "age",
+    "device_hours_per_day",
+    "phone_unlocks",
+    "notifications_per_day",
+    "social_media_mins",
+    "study_mins",
+    "physical_activity_days",
+    "sleep_hours",
+    "sleep_quality",
+    "anxiety_score",
+    "depression_score",
+    "stress_level",
+    "happiness_score",
+    "focus_score",
+    "productivity_score",
+    "digital_dependence_score",
+    "gender_Female",
+    "gender_Male",
+    "region_Africa",
+    "region_Asia",
+    "region_Europe",
+    "region_Middle East",
+    "region_North America",
+    "region_South America",
+    "income_level_High",
+    "income_level_Low",
+    "income_level_Lower-Mid",
+    "income_level_Upper-Mid",
+    "education_level_Bachelor",
+    "education_level_High School",
+    "education_level_Master",
+    "education_level_PhD",
+    "daily_role_Caregiver/Home",
+    "daily_role_Full-time Employee",
+    "daily_role_Part-time/Shift",
+    "daily_role_Student",
+    "daily_role_Unemployed_Looking",
+    "device_type_Android",
+    "device_type_Laptop",
+    "device_type_Tablet",
+    "device_type_iPhone"
+  ]
+}
